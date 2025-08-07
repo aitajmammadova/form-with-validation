@@ -9,10 +9,7 @@ This is a simple contact form built with *React, featuring real-time validation 
 - *React*
 - *React Hook Form*
 - *Zod*
-- *Vite* (if used)
-- *Tailwind CSS* (if used)
 
----
 
 ## 🧪 Validation Rules
 
@@ -22,10 +19,9 @@ The form includes the following fields:
 |---------|--------------------------------------------------------|
 | Name    | Required, minimum 2 characters                         |
 | Email   | Required, must be a valid email format                 |
-| Message | Required, minimum 10 characters, maximum 500 characters |
+| Message | Required, minimum 10 characters |
 
 All validation is handled using *Zod* schemas.
 
 ---
 
-## 📂 Project Structure
